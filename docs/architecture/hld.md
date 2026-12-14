@@ -44,7 +44,7 @@ These modules will operate within a single backend application.
 
 ## 5. Data Architecture
 
-PostgreSQL is the proposed primary database.
+PostgreSQL is the selected primary database.
 
 The initial physical data model is expected to contain users, tasks and sessions.
 

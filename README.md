@@ -41,10 +41,13 @@ The project also serves as a practical exploration of the complete software engi
 - [Domain Model](docs/architecture/domain-model.md)
 - [Architecture Decision Records](docs/adr/)
 - [Development Workflow](docs/development-workflow.md)
+- [Database Design](docs/architecture/database-design.md)
 
 ## Project Status
 
-Project initialization is in progress.
+Project initialization has been completed.
+
+Database engineering is in progress.
 
 Application implementation has not yet started.
 
