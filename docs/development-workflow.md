@@ -2,7 +2,7 @@
 
 Version: 1.0
 
-Status: Proposed — pending approval
+Status: Approved
 
 ## 1. Purpose
 
